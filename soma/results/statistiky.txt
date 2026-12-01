@@ -1,0 +1,23 @@
+D=10, MAXFES=100000, 30 běhů, PathLength=3, Step=0.11, PRT=0.3
+SOMA All-To-Random: NP=30, CFE/migrace=783 | SOMA All-To-Best: NP=30, CFE/migrace=783 | SOMA All-To-All: NP=10, CFE/migrace=2430
+
+--- Sphere [-5.12, 5.12]^10 ---
+Varianta                        Best       Worst        Mean      Median         Std
+------------------------------------------------------------------------------------
+SOMA All-To-Random         9.309e-28    1.59e-24   1.322e-25   1.972e-26   2.979e-25
+SOMA All-To-Best           4.014e-40   9.846e-37   7.393e-38   3.615e-38   1.726e-37
+SOMA All-To-All            2.116e-16   8.283e-15   1.727e-15   8.534e-16   2.109e-15
+
+--- Rosenbrock [-2.048, 2.048]^10 ---
+Varianta                        Best       Worst        Mean      Median         Std
+------------------------------------------------------------------------------------
+SOMA All-To-Random            0.5336       6.897       4.226       4.779       1.497
+SOMA All-To-Best             0.01781        6.27       2.093       2.316       1.127
+SOMA All-To-All              0.02618       6.635       3.684       3.956       1.696
+
+--- Schwefel [-500.0, 500.0]^10 ---
+Varianta                        Best       Worst        Mean      Median         Std
+------------------------------------------------------------------------------------
+SOMA All-To-Random         0.0001273   0.0001273   0.0001273   0.0001273   4.022e-13
+SOMA All-To-Best           0.0001273       118.4       7.896   0.0001273       29.54
+SOMA All-To-All            0.0001273       118.4       15.79   0.0001273       40.26
